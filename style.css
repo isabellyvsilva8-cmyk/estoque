@@ -1,3 +1,213 @@
 body {
     background-color: rgb(212, 212, 243);
 }
+
+/* 1. RESET BÁSICO E CORPO DA PÁGINA */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(212, 212, 243);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+}
+
+/* 2. MENU DE NAVEGAÇÃO (header.php) */
+nav {
+    background-color: #2b2d42;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav form {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+nav span {
+    color: #d8d8f6;
+    font-size: 14px;
+}
+
+nav button {
+    background-color: #d90429;
+    color: #ffffff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+nav button:hover {
+    background-color: #ef233c;
+}
+
+/* 3. CAIXA PRINCIPAL DO CONTEÚDO (main) */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #2b2d42;
+    border-bottom: 2px solid rgb(212, 212, 243);
+    padding-bottom: 10px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #555555;
+}
+
+/* 4. MENSAGENS DE AVISO E ERRO (header.php) */
+.aviso {
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.aviso.sucesso {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.aviso.erro {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* 5. TABELAS (index.php e historico.php) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+}
+
+th {
+    background-color: #f2f2fa;
+    color: #2b2d42;
+}
+
+tr:hover {
+    background-color: #f9f9fc;
+}
+
+/* Destaque para produto com estoque baixo */
+tr.baixo {
+    background-color: #ffe5e5;
+    color: #b30000;
+    font-weight: bold;
+}
+
+/* Links e botão de excluir na tabela */
+td.acoes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+td.acoes a {
+    color: #3f37c9;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+td.acoes a:hover {
+    text-decoration: underline;
+}
+
+button.perigo {
+    background-color: #d90429;
+    color: #ffffff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+button.perigo:hover {
+    background-color: #ef233c;
+}
+
+/* 6. FORMULÁRIOS (login.php, produto.php, movimentar.php) */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+}
+
+.formulario label {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    gap: 5px;
+}
+
+.formulario input,
+.formulario select {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.formulario small {
+    color: #666666;
+    font-size: 13px;
+}
+
+.formulario button {
+    background-color: #3f37c9;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.formulario button:hover {
+    background-color: #2b2d42;
+}
+
+/* 7. RODAPÉ (footer.php) */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #444444;
+    font-size: 14px;
+}
