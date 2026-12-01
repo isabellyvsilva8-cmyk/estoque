@@ -2,7 +2,7 @@ body {
     background-color: rgb(212, 212, 243);
 }
 
-/* 1. RESET BÁSICO E CORPO DA PÁGINA */
+/* CORPO DA PÁGINA */
 
 * {
     box-sizing: border-box;
@@ -16,7 +16,7 @@ body {
     color: #222222;
 }
 
-/* 2. MENU DE NAVEGAÇÃO (header.php) */
+/* MENU DE NAVEGAÇÃO */
 nav {
     background-color: #2b2d42;
     padding: 15px 30px;
@@ -59,7 +59,7 @@ nav button:hover {
     background-color: #ef233c;
 }
 
-/* 3. CAIXA PRINCIPAL DO CONTEÚDO (main) */
+/* CAIXA PRINCIPAL */
 main {
     max-width: 900px;
     margin: 30px auto;
@@ -81,7 +81,7 @@ h2 {
     color: #555555;
 }
 
-/* 4. MENSAGENS DE AVISO E ERRO (header.php) */
+/* MENSAGENS DE AVISO E ERRO */
 .aviso {
     padding: 12px;
     border-radius: 5px;
@@ -101,7 +101,7 @@ h2 {
     border: 1px solid #f5c6cb;
 }
 
-/* 5. TABELAS (index.php e historico.php) */
+/* TABELAS */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -161,7 +161,7 @@ button.perigo:hover {
     background-color: #ef233c;
 }
 
-/* 6. FORMULÁRIOS (login.php, produto.php, movimentar.php) */
+/* FORMULÁRIOS */
 .formulario {
     display: flex;
     flex-direction: column;
@@ -204,7 +204,7 @@ button.perigo:hover {
     background-color: #2b2d42;
 }
 
-/* 7. RODAPÉ (footer.php) */
+/* RODAPÉ */
 footer {
     text-align: center;
     padding: 20px;
